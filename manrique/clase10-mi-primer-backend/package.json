@@ -1,0 +1,12 @@
+{
+  "name": "mi-primer-backend",
+  "version": "1.0.0",
+  "description": "Primer servidor basico con Node.js y Express - Clase 10",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
