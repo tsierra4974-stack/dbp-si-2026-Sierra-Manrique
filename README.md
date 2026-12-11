@@ -36,7 +36,11 @@
 
 # | Manrique | `clase10-mi-primer-backend` | \Mi primer backend |
 
+<<<<<<< HEAD
 # | Manrique | `clase11-api-productos` | \Práctica11 |
+=======
+# | Manrique | `clase11-api-productos` | \Práctica 11 |
+>>>>>>> cdff10610100eb58d9667e74e810ccd8c3e49009
 
 # 
 
