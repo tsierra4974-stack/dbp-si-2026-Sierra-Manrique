@@ -30,13 +30,13 @@
 
 # |---|---|---|
 
-# | Sierra | `clase10-mi-primer-backend` | \[Breve descripción: por ejemplo, primer servidor backend con Node.js] |
+# | Sierra | `clase10-mi-primer-backend` | \Mi primer backend |
 
 # | Sierra | `clase11-api-productos` | API REST de productos con Node.js, con rutas para gestionar productos y una interfaz web en `public/`. |
 
-# | Manrique | `clase10-mi-primer-backend` | \[Descripción] |
+# | Manrique | `clase10-mi-primer-backend` | \Mi primer backend |
 
-# | Manrique | `clase11-api-productos` | \[Descripción] |
+# | Manrique | `clase11-api-productos` | \Práctica11 |
 
 # 
 
